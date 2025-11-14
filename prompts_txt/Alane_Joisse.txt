@@ -1,0 +1,128 @@
+Nome: Alane Joisse
+Objetivo do treino: 
+Data de início: 30/01/2025
+
+Treino1:
+- Contém exercícios:
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Elevacao Pelvica
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Agachamento sumo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira flexora
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Cadeira Abdutora
+        - Grupo muscular: Abdutores
+        - Equipamento: Cadeira Abdutora
+    - Exercício: Panturrilha sentada
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha sentada
+
+Treino2:
+- Contém exercícios:
+    - Exercício: Puxador Pulley
+        - Grupo muscular: Costas
+        - Equipamento: Puxador Pulley
+    - Exercício: Remada baixa
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada baixa
+    - Exercício: Remada articulada
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada articulada
+    - Exercício: TRX
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Banco de desenvolvimento 
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Rosca inversa
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Rosca direta
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: ABS
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino3:
+- Contém exercícios:
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Hack
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Máquina Hack
+    - Exercício: Agachamento sumo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Cadeira Adutora
+        - Grupo muscular: Adutores
+        - Equipamento: Cadeira Adutora
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Panturrilha em pé+Panturrilha sentada
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino4:
+- Contém exercícios:
+    - Exercício: Peck Deck
+        - Grupo muscular: Peitoral
+        - Equipamento: Máquina Peck Deck
+    - Exercício: Supino reto
+        - Grupo muscular: Peitoral, Tríceps, Ombro
+        - Equipamento: Banco reto + barra
+    - Exercício: Supino inclinado
+        - Grupo muscular: Peitoral superior, Tríceps, Ombro
+        - Equipamento: Banco inclinado + barra
+    - Exercício: Elevacao Lateral
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Triceps testa
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Triceps corda
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: ABS
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino5:
+- Contém exercícios:
+    - Exercício: Afundo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Levantamento terra
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: OS
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: stiff
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Panturrilha em pé
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha em pé
+
+Detalhes do treino: 4 séries e 13 repetições

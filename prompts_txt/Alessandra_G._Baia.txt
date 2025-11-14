@@ -1,0 +1,122 @@
+Nome: Alessandra G. Baia
+Objetivo do treino: G. de M.M
+Data de início: 23/03/2022
+
+Treino1:
+- Contém exercícios:
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Afundo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Cadeira Abdutora
+        - Grupo muscular: Abdutores
+        - Equipamento: Cadeira Abdutora
+    - Exercício: Panturrilha sentada
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha sentada
+
+Treino2:
+- Contém exercícios:
+    - Exercício: Peck Deck
+        - Grupo muscular: Peitoral
+        - Equipamento: Máquina Peck Deck
+    - Exercício: Supino inclinado
+        - Grupo muscular: Peitoral superior, Tríceps, Ombro
+        - Equipamento: Banco inclinado + barra
+    - Exercício: Supino reto
+        - Grupo muscular: Peitoral, Tríceps, Ombro
+        - Equipamento: Banco reto + barra
+    - Exercício: Banco de desenvolvimento
+        - Grupo muscular: Ombro
+        - Equipamento: Banco + Halteres/Barra
+    - Exercício: Triceps corda
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Abs
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino3:
+- Contém exercícios:
+    - Exercício: Afundo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Agachamento Sumo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Hack
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Máquina Hack
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Panturrilha sentada
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha sentada
+
+Treino4:
+- Contém exercícios:
+    - Exercício: Remada baixa
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada baixa
+    - Exercício: Puxador Pulley
+        - Grupo muscular: Costas
+        - Equipamento: Puxador Pulley
+    - Exercício: Remada articulada
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada articulada
+    - Exercício: TRX
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Rosca Martelo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Abs
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino5:
+- Contém exercícios:
+    - Exercício: Agachamento Bulgaro
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Stiff
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Cadeira Abdutora
+        - Grupo muscular: Abdutores
+        - Equipamento: Cadeira Abdutora
+    - Exercício: Panturrilha em pé
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha em pé
+    - Exercício: Panturrilha Sentada
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Detalhes do treino: 4 séries e 12 repetições

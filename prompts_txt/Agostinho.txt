@@ -1,0 +1,125 @@
+Nome: Agostinho
+Objetivo do treino: 
+Data de início: 11/01/2024
+
+Treino1:
+- Contém exercícios:
+    - Exercício: Supino reto
+        - Grupo muscular: Peitoral, Tríceps, Ombro
+        - Equipamento: Banco reto + barra
+    - Exercício: Supino inclinado
+        - Grupo muscular: Peitoral superior, Tríceps, Ombro
+        - Equipamento: Banco inclinado + barra
+    - Exercício: Crucifixo no Cross
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Triceps polia
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Triceps corda
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Banco de desenvolvimento 
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Elevacao Lateral
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino2:
+- Contém exercícios:
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Panturrilha em pé
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha em pé
+    - Exercício: Panturrilha sentada
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha sentada
+    - Exercício: ABS
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino3:
+- Contém exercícios:
+    - Exercício: Puxador Pulley
+        - Grupo muscular: Costas
+        - Equipamento: Puxador Pulley
+    - Exercício: TRX
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Remada baixa
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada baixa
+    - Exercício: Remada articulada
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada articulada
+    - Exercício: Rosca Scott
+        - Grupo muscular: Bíceps
+        - Equipamento: Banco Scott + barra
+    - Exercício: Rosca Direta
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Rosca Martelo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino4:
+- Contém exercícios:
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Cadeira Abdutora
+        - Grupo muscular: Abdutores
+        - Equipamento: Cadeira Abdutora
+    - Exercício: Panturrilha em pé
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha em pé
+    - Exercício: ABS
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino5:
+- Contém exercícios:
+    - Exercício: Graviton
+        - Grupo muscular: Costas, Bíceps
+        - Equipamento: Máquina Graviton
+    - Exercício: Remada baixa
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada baixa
+    - Exercício: Supino reto
+        - Grupo muscular: Peitoral, Tríceps, Ombro
+        - Equipamento: Banco reto + barra
+    - Exercício: Supino inclinado
+        - Grupo muscular: Peitoral superior, Tríceps, Ombro
+        - Equipamento: Banco inclinado + barra
+    - Exercício: Reamada Alta
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Banco de desenvolvimento 
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Elevacao Lateral
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Detalhes do treino: 4 séries e 13 repetições

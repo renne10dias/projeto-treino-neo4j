@@ -1,0 +1,131 @@
+Nome: Alana Souza
+Objetivo do treino: 
+Data de início: 26/10/2023
+
+Treino1:
+- Contém exercícios:
+    - Exercício: Elevacao Pelvica
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Agachamento Sumo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Stiff
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Panturrilha em pé
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha em pé
+
+Treino2:
+- Contém exercícios:
+    - Exercício: 15' Elíptico
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Remada baixa
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada baixa
+    - Exercício: Puxador Pulley
+        - Grupo muscular: Costas
+        - Equipamento: Puxador Pulley
+    - Exercício: 20' Burpee
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Supino inclinado
+        - Grupo muscular: Peitoral superior, Tríceps, Ombro
+        - Equipamento: Banco inclinado + barra
+    - Exercício: Banco de desenvolvimento
+        - Grupo muscular: Ombro
+        - Equipamento: Banco + Halteres/Barra
+    - Exercício: Elevacao Lateral
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: ABS
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino3:
+- Contém exercícios:
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Bulgaro
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira Abdutora
+        - Grupo muscular: Abdutores
+        - Equipamento: Cadeira Abdutora
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Panturrilha sentada
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha sentada
+
+Treino4:
+- Contém exercícios:
+    - Exercício: 15' Esteira
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Supino inclinado
+        - Grupo muscular: Peitoral superior, Tríceps, Ombro
+        - Equipamento: Banco inclinado + barra
+    - Exercício: Graviton
+        - Grupo muscular: Costas, Bíceps
+        - Equipamento: Máquina Graviton
+    - Exercício: Remada baixa
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada baixa
+    - Exercício: Puxador Pulley
+        - Grupo muscular: Costas
+        - Equipamento: Puxador Pulley
+    - Exercício: Triceps Corda
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Elevacao Lateral
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: ABS
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino5:
+- Contém exercícios:
+    - Exercício: Afundo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Elevacao Pelvica
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Stiff
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+
+Detalhes do treino: 4 séries e 13 repetições

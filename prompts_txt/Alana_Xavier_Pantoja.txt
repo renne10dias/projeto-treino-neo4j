@@ -1,0 +1,119 @@
+Nome: Alana Xavier Pantoja
+Objetivo do treino: Emagrecimento
+Data de início: 13/01/2024
+
+Treino1:
+- Contém exercícios:
+    - Exercício: 15 minutos Esteira
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Peck Deck
+        - Grupo muscular: Peitoral
+        - Equipamento: Máquina Peck Deck
+    - Exercício: Cadeira Abdutora
+        - Grupo muscular: Abdutores
+        - Equipamento: Cadeira Abdutora
+    - Exercício: Supino Inclinado
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Banco de Desenvolvimento
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino2:
+- Contém exercícios:
+    - Exercício: 10 minutos Elíptico
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Remada Baixa
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Cadeira Abdutora
+        - Grupo muscular: Abdutores
+        - Equipamento: Cadeira Abdutora
+    - Exercício: Panturrilha Em Pé
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: 15 minutos Esteira
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino3:
+- Contém exercícios:
+    - Exercício: 15 minutos Bike
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Agachamento Sumo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Supino Inclinado
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Elevação Lateral
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Hack
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Máquina Hack
+
+Treino4:
+- Contém exercícios:
+    - Exercício: 20 minutos Elíptico
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Graviton
+        - Grupo muscular: Costas, Bíceps
+        - Equipamento: Máquina Graviton
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Cadeira Adutora
+        - Grupo muscular: Adutores
+        - Equipamento: Cadeira Adutora
+    - Exercício: Rosca Direta
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: 15 minutos Esteira
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino5:
+- Contém exercícios:
+    - Exercício: 10 minutos Esteira
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Supino Inclinado
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: 20 minutos + 4 minutos Aeróbico
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Banco de Desenvolvimento
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Tríceps Corda
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: ABS
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Panturrilha Sentada
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Detalhes do treino: 4 séries e 13 repetições

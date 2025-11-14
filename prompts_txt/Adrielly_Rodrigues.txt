@@ -1,0 +1,125 @@
+Nome: Adrielly Rodrigues
+Objetivo do treino: Emagrecimento
+Data de início: 04/02/2025
+
+Treino1:
+- Contém exercícios:
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Hack
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Máquina Hack
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Mesa Flexora
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Mesa Flexora
+    - Exercício: Panturrilha em pé
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha em pé
+    - Exercício: 15' Esteira
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino2:
+- Contém exercícios:
+    - Exercício: Puxador Pulley
+        - Grupo muscular: Costas
+        - Equipamento: Puxador Pulley
+    - Exercício: Remada baixa
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada baixa
+    - Exercício: TRX
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Supino inclinado
+        - Grupo muscular: Peitoral superior, Tríceps, Ombro
+        - Equipamento: Banco inclinado + barra
+    - Exercício: Banco de desenvolvimento
+        - Grupo muscular: Ombro
+        - Equipamento: Banco + Halteres/Barra
+    - Exercício: ABS
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: 20' Elíptico
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino3:
+- Contém exercícios:
+    - Exercício: Agachamento Sumo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Elevacao Pelvica
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Leg Press 180
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 180
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Flexora Vertical
+        - Grupo muscular: Posterior de coxa
+        - Equipamento: Flexora Vertical
+    - Exercício: Cadeira Adutora
+        - Grupo muscular: Adutores
+        - Equipamento: Cadeira Adutora
+    - Exercício: Panturrilha em pé
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha em pé
+
+Treino4:
+- Contém exercícios:
+    - Exercício: Supino inclinado
+        - Grupo muscular: Peitoral superior, Tríceps, Ombro
+        - Equipamento: Banco inclinado + barra
+    - Exercício: Peck Deck
+        - Grupo muscular: Peitoral
+        - Equipamento: Máquina Peck Deck
+    - Exercício: Puxador Pulley
+        - Grupo muscular: Costas
+        - Equipamento: Puxador Pulley
+    - Exercício: Remada baixa
+        - Grupo muscular: Costas
+        - Equipamento: Máquina Remada baixa
+    - Exercício: Triceps Polia
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Rosca Direta
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: 20' Bicicleta
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Treino5:
+- Contém exercícios:
+    - Exercício: Agachamento Livre
+        - Grupo muscular: Quadríceps, Posterior, Glúteos
+        - Equipamento: Barra e pesos livres
+    - Exercício: Afundo
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Leg Press 45
+        - Grupo muscular: Quadríceps, Glúteos
+        - Equipamento: Leg Press 45
+    - Exercício: Cadeira Extensora
+        - Grupo muscular: Quadríceps
+        - Equipamento: Cadeira Extensora
+    - Exercício: Stiff
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+    - Exercício: Panturrilha em pé
+        - Grupo muscular: Panturrilhas
+        - Equipamento: Máquina Panturrilha em pé
+    - Exercício: 15' Esteira
+        - Grupo muscular: Não informado
+        - Equipamento: Não informado
+
+Detalhes do treino: 4 séries e 12-15 repetições
