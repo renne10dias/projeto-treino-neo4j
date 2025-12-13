@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <title>Assistente de Academia</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h1>🏋️ Assistente de Academia</h1>
+        <p>Treinos inteligentes baseados no seu histórico</p>
+    </header>
+
+    <section class="chat" id="chat"></section>
+
+    <section class="controls">
+        <input
+            type="text"
+            id="usuario"
+            placeholder="Nome do aluno (opcional)"
+        />
+
+        <textarea
+            id="mensagem"
+            placeholder="Ex: Monte um treino A/B focado em hipertrofia"
+        ></textarea>
+
+        <button onclick="enviar()">Enviar</button>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

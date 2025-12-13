@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    margin: 0;
+    padding: 0;
+    color: #e5e7eb;
+}
+
+.app {
+    max-width: 900px;
+    margin: auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 20px;
+    border-bottom: 1px solid #1e293b;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+.chat {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.msg {
+    margin-bottom: 16px;
+    max-width: 80%;
+    padding: 12px 16px;
+    border-radius: 10px;
+    line-height: 1.4;
+}
+
+.user {
+    background: #2563eb;
+    align-self: flex-end;
+}
+
+.bot {
+    background: #1e293b;
+    border-left: 4px solid #22c55e;
+}
+
+.controls {
+    padding: 16px;
+    border-top: 1px solid #1e293b;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.controls input,
+.controls textarea {
+    width: 100%;
+    padding: 10px;
+    background: #020617;
+    color: #e5e7eb;
+    border: 1px solid #334155;
+    border-radius: 6px;
+}
+
+.controls textarea {
+    resize: none;
+    height: 80px;
+}
+
+.controls button {
+    background: #22c55e;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.controls button:hover {
+    background: #16a34a;
+}
