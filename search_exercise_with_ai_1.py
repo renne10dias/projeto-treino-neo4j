@@ -75,7 +75,7 @@ Organize os resultados de forma clara e recomende treinos com base nas informaç
 # Main execution
 def main():
     # Conectar ao banco (replace with actual credentials)
-    url = os.getenv("NEO4J_URL")
+    url = os.getenv("NEO4J_URI")
     user = os.getenv("NEO4J_USER")
     password = os.getenv("NEO4J_PASSWORD")
     conn = Neo4jConnectionSearchExerciseWithAi(url, user, password)
