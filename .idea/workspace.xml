@@ -5,23 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4fb570b6-5a73-4eaf-8a89-ee3ce0061aef" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/projetoTreino-neo4j.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assistente_virtual/assistant_server.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assistente_virtual/assistant_server1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assistente_virtual/processar_treinos.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assistente_virtual/validar_neo4j.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assistente_virtual/web/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assistente_virtual/web/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assistente_virtual/web/style.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/neo4j.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/search_exercise_with_ai_1.py" beforeDir="false" afterPath="$PROJECT_DIR$/search_exercise_with_ai_1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,22 +44,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.assistant_server1.executor": "Run",
-    "Python.processar_treinos.executor": "Run",
-    "Python.search_exercise_with_ai_1.executor": "Run",
-    "Python.validar_neo4j.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/LENOVO/Documents/IA/projetoTreino-neo4j"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.assistant_server1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.processar_treinos.executor&quot;: &quot;Run&quot;,
+    &quot;Python.search_exercise_with_ai_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.validar_neo4j.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/LENOVO/Documents/IA/projetoTreino-neo4j&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="assistant_server1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="projetoTreino-neo4j" />
